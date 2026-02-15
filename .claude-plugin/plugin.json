@@ -1,0 +1,10 @@
+{
+  "name": "bumper",
+  "version": "0.1.0",
+  "description": "Bump plugin semver, update files, tag, and push",
+  "author": {
+    "name": "James Prial",
+    "email": "prialjames17@gmail.com"
+  },
+  "license": "MIT"
+}
